@@ -89,7 +89,18 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .rank .r{color:var(--mute);font-size:14px;white-space:nowrap}
 .rank .v{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
 .startboard{margin-top:clamp(24px,4vw,48px)}
-@media(max-width:820px){.start,.play,.end{grid-template-columns:minmax(0,1fr)}.end>div[style]{grid-column:auto!important;grid-row:auto!important}.photo{max-width:440px;width:100%;margin:0 auto;aspect-ratio:4/4.4}.collage{order:-1}}
+@media(max-width:820px){.start,.end{grid-template-columns:minmax(0,1fr)}.end>div[style]{grid-column:auto!important;grid-row:auto!important}.collage{order:-1}
+.wrap{padding-top:12px;padding-bottom:12px}
+#vPlay:not(.hidden){display:flex;flex-direction:column;height:calc(100svh - 28px - 24px);position:relative}
+.top{margin-bottom:8px}.top .pts{font-size:22px}
+.play{display:flex;flex-direction:column;align-items:stretch;flex:1;min-height:0;gap:10px}
+.play>div:first-child{flex:1;min-height:0;display:flex;flex-direction:column}
+.photo{flex:1;min-height:0;aspect-ratio:auto;box-shadow:0 0 0 4px var(--panel);border-radius:16px}
+.clock{margin:8px 0 2px;height:10px}.secs{font-size:13px}
+.ask{gap:8px}.ask h2{display:none}
+.opts{gap:8px}.opt{min-height:58px;font-size:15px;padding:10px 12px;border-radius:12px}
+#fb{position:absolute;left:0;right:0;top:40px;z-index:5;box-shadow:0 10px 30px rgba(0,0,0,.45);background:#0a281f}
+#fb .btn{width:100%}}
 @media(max-width:420px){.opt{font-size:15px;padding:12px;min-height:68px}}
 @media(prefers-reduced-motion:reduce){.photo img{transition:none!important}}
 </style>
@@ -129,8 +140,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
     <div class="ask">
       <h2>Uit welke film komt dit ornament?</h2>
       <div class="opts" id="opts"></div>
-      <div class="fb hidden" id="fb"><strong id="fbT"></strong><span id="fbS"></span></div>
-      <div class="row"><button class="btn hidden" id="next">Volgende</button></div>
+      <div class="fb hidden" id="fb"><strong id="fbT"></strong><span id="fbS"></span><div class="row" style="margin-top:6px"><button class="btn hidden" id="next">Volgende</button></div></div>
     </div>
   </div>
 </section>
