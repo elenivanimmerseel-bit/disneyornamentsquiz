@@ -135,7 +135,8 @@ h1 em{font-style:normal;display:block;background:linear-gradient(90deg,#ffe9a8,#
 .dust{position:absolute;width:4px;height:4px;border-radius:50%;background:#fff3c4;box-shadow:0 0 6px 2px rgba(255,220,120,.8);animation:dust 1.4s ease-out forwards}
 @keyframes dust{to{opacity:0;transform:translate(var(--dx),40px) scale(.2)}}
 body.playing .fairy-layer{display:none}
-@media(max-width:820px){.start{grid-template-columns:minmax(0,1fr)!important;text-align:center}.tree{--b:clamp(30px,8.4vw,42px);gap:4px}.tree .tr{gap:4px}.start{gap:14px}.start h1{font-size:44px}.lead{font-size:16px}.kick{font-size:15px}.chips,.start .row{justify-content:center}.name{margin:0 auto}}
+@media(max-width:820px){.start{grid-template-columns:minmax(0,1fr)!important;text-align:center}.tree{--b:min(7vw,3.9svh,34px);gap:3px}.tree .tr{gap:3px}.tree .star{margin-bottom:-2px}.lx{display:none}.chips span{font-size:13px;padding:4px 10px}.chips span:nth-child(2){display:none}.name{gap:4px}.tree .tr{gap:4px}.start{gap:14px}.start h1{font-size:44px}.lead{font-size:16px}.kick{font-size:15px}.chips,.start .row{justify-content:center}.name{margin:0 auto}}
+@media(max-width:820px) and (max-height:740px){.kick{display:none}.start h1{font-size:38px}.tree{--b:min(7vw,3.5svh,34px)}.start{gap:10px}.intro{gap:12px}}
 @media(prefers-reduced-motion:reduce){.snow i,.tree .star,.bb{animation:none}.fairy-layer{display:none}}
 </style>
 </head>
@@ -149,7 +150,7 @@ body.playing .fairy-layer{display:none}
     <div class="intro">
       <p class="kick">24 ornamenten, 24 films</p>
       <h1>Raad de <em>Disneyfilm</em></h1>
-      <p class="lead">Elke bal in deze boom is een echt ornament uit mijn kerstboom. Herken jij de film voor de klok afloopt? Kies tussen vier titels die verdacht goed op elkaar lijken.</p>
+      <p class="lead">Elke bal in deze boom is een echt ornament uit mijn kerstboom. Herken jij de film voor de klok afloopt?<span class="lx"> Kies tussen vier titels die verdacht goed op elkaar lijken.</span></p>
       <div class="chips"><span>12 seconden per foto</span><span>Foto zoomt langzaam uit</span><span>Tot 1000 punten</span></div>
       <label class="name" for="pname">Je naam (voor het klassement)
         <input id="pname" maxlength="30" required autocomplete="nickname" placeholder="bv. Sofie">
