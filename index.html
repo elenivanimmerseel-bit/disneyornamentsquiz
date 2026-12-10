@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Raad de Kerstfilm</title>
+<title>Raad de Disneyfilm</title>
 <meta name="claude:search" content="Een kerstquiz waarin je op basis van foto's van kerstornamenten in een kerstboom raadt uit welke Disney- of Pixarfilm ze komen. Per foto kies je uit vier gelijkaardige filmtitels, tegen de klok, terwijl de foto langzaam uitzoomt. Een gedeeld klassement toont de beste score van elke speler. Donkergroene kerstsfeer met gouden lichtjes, score en eindklassement zoals een pubquiz of filmquiz.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
@@ -112,7 +112,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 <section id="vStart">
   <div class="start">
     <div class="intro">
-      <h1>Raad de kerstfilm</h1>
+      <h1>Raad de Disneyfilm</h1>
       <p class="lead">Elke foto is een ornament uit mijn kerstboom. Uit welke film komt het? Kies tussen vier titels die verdacht goed op elkaar lijken.</p>
       <ul class="rules">
         <li><b>24</b><span>ornamenten, in willekeurige volgorde</span></li>
@@ -255,7 +255,7 @@ function answer(k){
 function next(){S.i++;if(S.i<D.length)ask();else end()}
 function verdict(r){
   if(r===24)return 'Disney-orakel';
-  if(r>=20)return 'Kerstfilmkenner';
+  if(r>=20)return 'Disneykenner';
   if(r>=15)return 'Echte filmfan';
   if(r>=10)return 'Nog wat films kijken deze kerst';
   return 'Tijd voor een Disney-marathon';
@@ -273,7 +273,7 @@ function end(){
 }
 function copyScore(){
   const r=S.res.filter(x=>x.ok).length;
-  const txt=`${S.name||'Ik'} scoorde ${S.pts.toLocaleString('nl-BE')} punten bij Raad de kerstfilm (${r}/${D.length} juist). Kan jij beter?`;
+  const txt=`${S.name||'Ik'} scoorde ${S.pts.toLocaleString('nl-BE')} punten bij Raad de Disneyfilm (${r}/${D.length} juist). Kan jij beter?`;
   navigator.clipboard?.writeText(txt).then(()=>$('copied').textContent='Gekopieerd! Plak het in de groepschat.',()=>$('copied').textContent=txt);
   if(!navigator.clipboard)$('copied').textContent=txt;
 }
